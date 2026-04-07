@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "antd": {
+      "source": "ant-design/ant-design-cli",
+      "sourceType": "github",
+      "computedHash": "1f354b21a4cf544db366c685325c1b50754d31015ce24d88998cd05a276e901b"
+    }
+  }
+}
